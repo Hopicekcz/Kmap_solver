@@ -1,0 +1,14 @@
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\bin\Debug\net8.0\KarnaughMap.exe
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\bin\Debug\net8.0\KarnaughMap.deps.json
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\bin\Debug\net8.0\KarnaughMap.runtimeconfig.json
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\bin\Debug\net8.0\KarnaughMap.dll
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\bin\Debug\net8.0\KarnaughMap.pdb
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.GeneratedMSBuildEditorConfig.editorconfig
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.AssemblyInfoInputs.cache
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.AssemblyInfo.cs
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.csproj.CoreCompileInputs.cache
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.dll
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\refint\KarnaughMap.dll
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.pdb
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\KarnaughMap.genruntimeconfig.cache
+R:\PRG\Kmap-solver\karnaugh-map\CS-kmap\obj\Debug\net8.0\ref\KarnaughMap.dll
